@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>詳細シミュレーター｜住まい相場ナビ（都道府県・坪数別の解体×買取×農機具試算）</title>
+  <meta name="description" content="都道府県・建物の広さ・築年数・道幅・荷物や農機具の有無から、実家の空き家でいちばんお金が残る順番と解体・補助金の目安を詳しく無料試算します。" />
+  <link rel="stylesheet" href="./css/shindan.css" />
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+
+  <header class="sd-header">
+    <div class="sd-header-inner">
+      <a class="sd-brand" href="./index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>住まい相場ナビ</span>
+      </a>
+      <span class="sd-pr">PR</span>
+    </div>
+    <div id="live-ticker" class="live-ticker" role="status" aria-live="polite" hidden>
+      <span class="live-dot" aria-hidden="true"></span>
+      <span class="live-text">過去24時間で <strong id="live-count">--</strong>人 が診断しています</span>
+    </div>
+  </header>
+
+  <main class="sd-main">
+    <section class="sd-hero" id="shindan-top">
+      <div class="sd-stop-pill">都道府県・坪数・道幅まで詳しく試算</div>
+      <h1 id="sd-title" class="sd-h1">
+        実家の空き家、<br />
+        <span class="sd-h1-accent">詳細相場シミュレーター</span>
+      </h1>
+      <div class="sd-pills">
+        <span>✓ 診断は電話番号なし</span>
+        <span>✓ 60秒・完全無料</span>
+      </div>
+    </section>
+
+    <section class="sd-window" aria-label="詳細相場シミュレーター">
+      <div id="shindan-app">
+        <p class="sd-loading">シミュレーターを読み込んでいます…</p>
+      </div>
+    </section>
+
+    <div class="sd-switch-card">
+      <img class="sd-switch-avatar" src="./images/chat-concierge.jpg" alt="案内担当さくら" />
+      <div class="sd-switch-body">
+        <strong>もっとサクッと3問だけで調べたい方へ</strong>
+        <a href="./index.html" class="sd-switch-link">3問かんたんチャット診断へ戻る →</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="sd-footer">
+    <div class="sd-footer-links">
+      <a href="./index.html">3問チャット診断</a>
+      <a href="./article.html">解説記事</a>
+      <a href="./about.html">運営者情報・免責事項</a>
+      <a href="./privacy.html">プライバシーポリシー</a>
+    </div>
+    <p class="sd-copy">&copy; 2026 住まい相場ナビ</p>
+  </footer>
+
+  <script type="module" src="./js/shindan.js"></script>
+</body>
+</html>
